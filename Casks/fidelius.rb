@@ -1,6 +1,6 @@
 cask "fidelius" do
-  version "1.0.4"
-  sha256 "b4cb6d691a9a08721558a4609eaffa4d3d36eb992a1b39666fe321d34e90ee4b"
+  version "1.0.6"
+  sha256 "ae6a8de18e01becaa41dfac96677f6077df32fecc2e0265a260b6cce9629c90a"
 
   url "https://downloads.blisslabs.dev/fidelius/Fidelius-#{version}.dmg"
   name "Fidelius"
