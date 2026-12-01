@@ -1,6 +1,6 @@
 cask "accio" do
-  version "1.0.6"
-  sha256 "36715ca5cd4a9c3b182e31e1d3513cf592b38cc9ef0aee7907bf93fd225adacb"
+  version "1.0.7"
+  sha256 "b253f93c7376582e4629f8c14f83017c0c80b4892b557bfd8761986ffc032776"
 
   url "https://downloads.blisslabs.dev/fidelius/accio-#{version}.zip"
   name "accio"
